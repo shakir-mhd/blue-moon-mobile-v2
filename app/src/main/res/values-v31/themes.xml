@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.HotelTheBlueMoon" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/resort_blue_950</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/resort_blue_900</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+
+        <item name="colorSecondary">@color/resort_gold_400</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/resort_gold_50</item>
+        <item name="colorOnSecondaryContainer">@color/resort_blue_950</item>
+
+        <item name="colorTertiary">@color/resort_gold_500</item>
+        <item name="android:colorBackground">@color/resort_blue_50</item>
+        <item name="colorOnBackground">@color/slate_800</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/slate_800</item>
+        <item name="colorSurfaceVariant">@color/surface_variant_light</item>
+        <item name="colorOnSurfaceVariant">@color/slate_600</item>
+        <item name="colorOutline">@color/slate_200</item>
+        <item name="colorError">@color/error_red</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Branded Hotel The Blue Moon launch splash screen (Android 12+) -->
+        <item name="android:windowSplashScreenBackground">@color/resort_blue_950</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/resort_blue_950</item>
+    </style>
+
+</resources>
