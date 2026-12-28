@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hotel The Blue Moon</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_rooms">Rooms</string>
+    <string name="nav_pricing">Pricing</string>
+    <string name="nav_amenities">Amenities</string>
+    <string name="nav_contact">Contact</string>
+    <string name="brand_short">Blue Moon</string>
+    <string name="brand_subtitle">LUXURY BEACH RESORT</string>
+    <string name="action_reserve">RESERVE</string>
+    <string name="action_book">BOOK</string>
+    <string name="action_close">Close</string>
+    <string name="action_previous">Previous</string>
+    <string name="action_next">Next</string>
+    <string name="hero_tagline">LUXURY BEACH RESORT &#8226; UNAWATUNA, GALLE</string>
+    <string name="hero_desc">If you are looking for a perfect holiday experience with memories to cherish, you are at the right place. Let\'s plan a reasonable stay for you.</string>
+    <string name="about_desc">We will help you experience the Blue Moon life in its true sense. From living among the residents to eating authentic delicacies you are sure to walk home with memories and wonderful moments.</string>
+    <string name="rooms_header_desc">If you are looking for a home away from home, just walk in here. You can get both, an incredible and relaxing experience while you are on a holiday.</string>
+    <string name="pricing_header_desc">Experience absolute transparent pricing with tailored packages. Choose between a cozy night stay or maximize your luxury with a flexible 24-hour full-day experience.</string>
+    <string name="amenities_header_desc">We offer a comprehensive range of premium amenities and experiences under one roof to make your stay soothing and unforgettable.</string>
+    <string name="contact_header_desc">Do you want to enquire about our pricing, current offers and arrangements we can help you with? Give us a call or send in your concerns through the form below.</string>
+    <string name="pricing_note_night">Standard Stay: Check-in from 2:00 PM, Check-out by 11:00 AM standard resort hours.</string>
+    <string name="pricing_note_day">Ultimate Stay: Dynamic 24-hour cycle. Check out exactly 24 hours after your chosen check-in time.</string>
+    <string name="error_no_dialer">No phone app available on this device.</string>
+    <string name="error_no_email">No email app available on this device.</string>
+</resources>

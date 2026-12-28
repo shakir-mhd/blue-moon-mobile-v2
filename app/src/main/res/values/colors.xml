@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hotel The Blue Moon Brand Colors -->
+    <color name="resort_blue_950">#0C1A30</color>
+    <color name="resort_blue_900">#1E3054</color>
+    <color name="resort_blue_800">#315491</color>
+    <color name="resort_blue_50">#F2F7FC</color>
+    <color name="resort_blue_950_a50">#800C1A30</color>
+    <color name="resort_blue_950_a60">#990C1A30</color>
+    <color name="resort_blue_950_a65">#A60C1A30</color>
+    <color name="resort_blue_950_a85">#D90C1A30</color>
+    <color name="resort_blue_950_a90">#E60C1A30</color>
+    <color name="resort_blue_950_a95">#F20C1A30</color>
+
+    <color name="resort_gold_500">#B8813D</color>
+    <color name="resort_gold_400">#C59A58</color>
+    <color name="resort_gold_300">#D5B780</color>
+    <color name="resort_gold_300_a50">#80D5B780</color>
+    <color name="resort_gold_200">#E6D3AF</color>
+    <color name="resort_gold_50">#FBF9F4</color>
+    <color name="resort_gold_50_a15">#26FBF9F4</color>
+
+    <color name="slate_900">#0F172A</color>
+    <color name="slate_800">#1E293B</color>
+    <color name="slate_700">#334155</color>
+    <color name="slate_600">#475569</color>
+    <color name="slate_500">#64748B</color>
+    <color name="slate_400">#94A3B8</color>
+    <color name="slate_200">#E2E8F0</color>
+    <color name="slate_100">#F1F5F9</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_a88">#E0FFFFFF</color>
+    <color name="white_a85">#D9FFFFFF</color>
+    <color name="white_a75">#BFFFFFFF</color>
+    <color name="white_a70">#B3FFFFFF</color>
+    <color name="white_a65">#A6FFFFFF</color>
+    <color name="white_a20">#33FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="black_a95">#F2000000</color>
+    <color name="black_a60">#99000000</color>
+
+    <color name="star_gold">#FFB800</color>
+    <color name="success_green">#16A34A</color>
+    <color name="success_green_bg">#2616A34A</color>
+    <color name="error_red">#B3261E</color>
+    <color name="border_light">#E2E8F0</color>
+    <color name="surface_variant_light">#F8FAFC</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Apple Liquid Glass Tokens -->
+    <color name="glass_hairline">#E5EAF2</color>
+    <color name="glass_surface_dark">#910C1A30</color>
+    <color name="glass_surface_dark_fallback">#DA0C1A30</color>
+    <color name="glass_rim_light">#88FFFFFF</color>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="LiquidGlassContainer">
+        <attr name="glassCornerRadius" format="dimension" />
+        <attr name="glassBlurRadius" format="dimension" />
+        <attr name="glassPillShape" format="boolean" />
+        <attr name="glassTintColor" format="color" />
+        <attr name="glassFallbackTintColor" format="color" />
+    </declare-styleable>
+</resources>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/resort_blue_50">
+
+    <!-- Full-Bleed Edge-to-Edge Fragment Area -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- Floating Apple Liquid Glass Top Capsule -->
+    <com.bluemoon.resort.ui.glass.LiquidGlassContainer
+        android:id="@+id/top_bar_container"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_gravity="top"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="48dp"
+        android:layout_marginEnd="12dp"
+        android:elevation="12dp"
+        app:glassBlurRadius="22dp"
+        app:glassFallbackTintColor="@color/glass_surface_dark_fallback"
+        app:glassPillShape="true"
+        app:glassTintColor="@color/glass_surface_dark">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingStart="18dp"
+            android:paddingEnd="10dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="8dp"
+                android:layout_toStartOf="@id/btn_reserve_top"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:importantForAccessibility="no"
+                    android:rotation="-15"
+                    android:src="@drawable/ic_moon"
+                    app:tint="@color/resort_gold_300" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:fontFamily="serif"
+                        android:maxLines="1"
+                        android:text="@string/app_name"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.12"
+                        android:text="@string/brand_subtitle"
+                        android:textColor="@color/resort_gold_300"
+                        android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_reserve_top"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:insetTop="5dp"
+                android:insetBottom="5dp"
+                android:letterSpacing="0.04"
+                android:minWidth="48dp"
+                android:minHeight="48dp"
+                android:paddingStart="14dp"
+                android:paddingTop="0dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="0dp"
+                android:text="@string/action_reserve"
+                android:textColor="@color/resort_blue_950"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/resort_gold_400"
+                app:cornerRadius="20dp" />
+        </RelativeLayout>
+    </com.bluemoon.resort.ui.glass.LiquidGlassContainer>
+
+    <!-- Floating Apple Liquid Glass Bottom Navigation Bar -->
+    <com.bluemoon.resort.ui.glass.LiquidGlassNavBar
+        android:id="@+id/glass_bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginBottom="28dp"
+        android:elevation="16dp"
+        app:glassBlurRadius="24dp"
+        app:glassFallbackTintColor="@color/glass_surface_dark_fallback"
+        app:glassPillShape="true"
+        app:glassTintColor="@color/glass_surface_dark" />
+
+</FrameLayout>

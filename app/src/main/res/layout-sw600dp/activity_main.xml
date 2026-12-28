@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/resort_blue_50">
+
+    <!-- Main Fragment Area (keeps clear of floating tablet glass rail) -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="112dp"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- Floating Apple Liquid Glass Tablet Navigation Rail -->
+    <com.bluemoon.resort.ui.glass.LiquidGlassContainer
+        android:id="@+id/nav_rail_container"
+        android:layout_width="88dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start|center_vertical"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="24dp"
+        android:elevation="14dp"
+        app:glassBlurRadius="24dp"
+        app:glassCornerRadius="28dp"
+        app:glassFallbackTintColor="@color/glass_surface_dark_fallback"
+        app:glassPillShape="false"
+        app:glassTintColor="@color/glass_surface_dark">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <com.google.android.material.navigationrail.NavigationRailView
+                android:id="@+id/navigation_rail"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                app:elevation="0dp"
+                app:headerLayout="@layout/nav_rail_header"
+                app:itemActiveIndicatorStyle="@style/Resort.NavRail.ActiveIndicator"
+                app:itemIconTint="@color/nav_icon_tint"
+                app:itemTextColor="@color/nav_text_tint"
+                app:labelVisibilityMode="labeled"
+                app:menu="@menu/bottom_nav_menu" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_book_rail"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="16dp"
+                android:insetTop="5dp"
+                android:insetBottom="5dp"
+                android:minWidth="48dp"
+                android:minHeight="48dp"
+                android:paddingStart="12dp"
+                android:paddingTop="0dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="0dp"
+                android:text="@string/action_book"
+                android:textColor="@color/resort_blue_950"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/resort_gold_400"
+                app:cornerRadius="20dp" />
+        </LinearLayout>
+    </com.bluemoon.resort.ui.glass.LiquidGlassContainer>
+
+</FrameLayout>
